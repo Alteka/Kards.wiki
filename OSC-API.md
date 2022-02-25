@@ -1,6 +1,6 @@
-# OSC API Documentation
+# OSC API - v1.2
 
-Kards listens on port 25518 (beer) and largely speaking follows the same format as the Kards config object. Currently there are no OSC replies although if it's popular then we can look to add this.
+Kards v1.2 and newer listens on port 25518 (beer) and largely speaking follows the same format as the Kards config object. Currently there are no OSC replies although if it's popular then we can look to add this.
 
 ## Variables...
 All variables get converted to the correct type, so for example to set a Boolean value to true, you can pass a "1" as an integer. False would be 0. Strings should be passed in double quotes (") and numbers as integer or decimal numbers without quotes. 
