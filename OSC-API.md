@@ -1,4 +1,4 @@
-# ## # OSC API Documentation
+# OSC API Documentation
 
 Kards listens on port 25518 (beer) and largely speaking follows the same format as the Kards config object. Currently there are no OSC replies although if it's popular then we can look to add this.
 
