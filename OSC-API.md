@@ -18,9 +18,10 @@ We have also implemented a few shortcuts for ease, along with multiple ways to d
 
 
 `/animated` or `/motion` with a `1` or `0` will control motion.
-/showInfo controls the information overlay.
 
-/cardType followed by a string will set the card type. The options are:
+`/showInfo` controls the information overlay.
+
+`/cardType` followed by a string will set the card type. The options are:
 "alteka", "bars", "grid", "led", "ramp", "placeholder", "audioSync", "deghost" 
 
 /name "PPT Main" will set the name that is displayed on the card (or read out by audio).
