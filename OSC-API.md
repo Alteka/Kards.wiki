@@ -10,11 +10,14 @@ We have also implemented a few shortcuts for ease, along with multiple ways to d
 ## Card Visibility
 `/visible 1` - Turn on card output
 
-`/enabled 1` - as above.
+`/enabled 1` - as above
+
 `/enable` - Turn on output
+
 `/disable` - Turn off output
 
-/animated or /motion with a 1 or 0 will control motion.
+
+`/animated` or `/motion` with a `1` or `0` will control motion.
 /showInfo controls the information overlay.
 
 /cardType followed by a string will set the card type. The options are:
