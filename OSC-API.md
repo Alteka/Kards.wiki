@@ -9,6 +9,7 @@ We have also implemented a few shortcuts for ease, along with multiple ways to d
 
 ## Card Visibility
 `/visible 1` - Turn on card output
+
 `/enabled 1` - as above.
 `/enable` - Turn on output
 `/disable` - Turn off output
