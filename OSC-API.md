@@ -1,17 +1,17 @@
-OSC API Documentation
+# ## # OSC API Documentation
 
 Kards listens on port 25518 (beer) and largely speaking follows the same format as the Kards config object. Currently there are no OSC replies although if it's popular then we can look to add this.
 
-Variables...
+## Variables...
 All variables get converted to the correct type, so for example to set a Boolean value to true, you can pass a "1" as an integer. False would be 0. Strings should be passed in double quotes (") and numbers as integer or decimal numbers without quotes. 
 
 We have also implemented a few shortcuts for ease, along with multiple ways to do the same thing. For details just look at osc.js.
 
-Card Visibility
-/visible 1 - Turn on card output
-/enabled 1 - as above.
-/enable - Turn on output
-/disable - Turn off output
+## Card Visibility
+`/visible 1` - Turn on card output
+`/enabled 1` - as above.
+`/enable` - Turn on output
+`/disable` - Turn off output
 
 /animated or /motion with a 1 or 0 will control motion.
 /showInfo controls the information overlay.
